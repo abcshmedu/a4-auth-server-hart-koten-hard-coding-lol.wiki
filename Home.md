@@ -1,4 +1,9 @@
-# Welcome to the a4-auth-server-hart-koten-hard-coding-lol wiki!
+# Welcome Visitor! 
+## This is our Wiki! 
+### Not very informative!
+<br>
+<br>
+
 
 > The best thing about a boolean is even if you are wrong, you are only off by a bit. <br>
 ***
