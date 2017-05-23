@@ -12,3 +12,5 @@
 > Programming is like sex. One mistake and you have to support it for the rest of your life. (Michael Sinz) <br>
 
 ***
+
+> Walking on water and developing software from a specification are easy if both are frozen. (Edward V Berard)
